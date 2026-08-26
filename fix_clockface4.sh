@@ -1,0 +1,1 @@
+sed -i 's/val innerDialSize = 220.dp/val innerDialSize = 220.dp\n    val cPrimarySlate = PrimarySlate\n    val cPrimaryInk = PrimaryInk\n    val cTextMuted = TextMuted\n    val cNeumorphicSurface = NeumorphicSurface/g' app/src/main/java/com/example/ui/components/ClockFace.kt

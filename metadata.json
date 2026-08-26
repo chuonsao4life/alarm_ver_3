@@ -1,0 +1,8 @@
+{
+  "name": "Clock Ver 2",
+  "description": "Soft neumorphic native Android clock app with World Clock, Alarm, Stopwatch, Timer, Presets, and Settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
